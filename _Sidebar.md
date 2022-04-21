@@ -5,6 +5,10 @@
 * [Техническое задание заказчика][home]
 * [Тех задание v1.0.0][techdocs]
 
+### Правила
+
+* [User manual][usermanual]
+
 ### Библиотека
 
 * [User manual][usermanual]
