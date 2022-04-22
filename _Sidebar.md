@@ -7,7 +7,7 @@
 ### Правила
 
 * [Правила для to-do][rules_for_todo]
-* [Правила][rules_for_enchancement]
+* [Правила для enchancement][rules_for_enchancement]
 * [Правила][rules]
 
 ### Отчеты
