@@ -6,7 +6,7 @@
 
 ### Правила
 
-* [User manual][usermanual]
+* [User rules][rules]
 
 ### Отчеты
 
