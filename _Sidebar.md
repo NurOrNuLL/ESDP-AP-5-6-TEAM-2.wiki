@@ -9,7 +9,7 @@
 * [Правила для to-do][rules_for_todo]
 * [Правила для enchancement][rules_for_enchancement]
 * [Правила для bug_fix][rules_for_bug_fix]
-* [Наш GitFlow](https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2.wiki.git)
+* [Наш GitFlow][rules_for_our_gitflow]
 
 ### Отчеты
 
