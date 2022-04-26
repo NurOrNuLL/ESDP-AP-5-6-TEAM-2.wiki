@@ -9,7 +9,7 @@
 * [Правила для to-do][rules_for_todo]
 * [Правила для enchancement][rules_for_enchancement]
 * [Правила для bug_fix][rules_for_bug_fix]
-* [Наш GitFlow][rules_for_our_gitflow]
+* [Наш GitFlow][rules_for_gitflow]
 
 ### Отчеты
 
