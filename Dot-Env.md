@@ -21,10 +21,6 @@
 
     load_dotenv('.env')
 
-Запустить файл settings.py:
-
-    $ python settings.py
-
 Внести в файл manage.py:
 
     import os
