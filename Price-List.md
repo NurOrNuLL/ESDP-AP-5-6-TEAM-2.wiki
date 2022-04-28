@@ -1,1 +1,4 @@
-![image](https://user-images.githubusercontent.com/104004992/165730472-a06ba27c-1d18-434a-99b0-dbfa20570f5b.png)
+| Syntax      | Description | Test Text     |
+| :---        |    :----:   |          ---: |
+| Header      | Title       | Here's this   |
+| Paragraph   | Text        | And more      |
