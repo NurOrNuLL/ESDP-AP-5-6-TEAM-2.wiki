@@ -68,7 +68,9 @@
     form dotenv import load_dotenv, find_dotenv
 
 Вариант 1
+
     load_dotenv(os.join(os.dirname(__file__), '.env')
 
 Вариант 2
+
     load_dotenv(find_dotenv(usecwd=True))
