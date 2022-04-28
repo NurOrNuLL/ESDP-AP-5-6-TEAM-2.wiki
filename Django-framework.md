@@ -21,10 +21,10 @@ $ source venv/bin/activate
 
 $ . venv/bin/activate
 
-Для установки зависимостей из файла, в том числе Django, используется команда pip install с флагом -r:
+Для установки зависимостей из файла, в том числе Django:
 
 (venv) ...$ pip install -r requirements.txt
 
-Также Django можно установить самостоятельно командой:
+Также Django можно установить самостоятельно:
 
 $ pip install Django
