@@ -23,6 +23,7 @@
 
 * [Библиотека][library]
 * [Django][rules_for_django]
+* [Django REST framework][rules_for_drf]
 
 ### О нас
 * [О нас][aboutus]
@@ -45,6 +46,8 @@
 [ourtechdocs]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9D%D0%B0%D1%88%D0%B5-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%B5%D1%85-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8
 
 [rules_for_django]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Django-framework
+
+[rules_for_drf]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Django-REST-framework
 
 [price]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Price-List
 
