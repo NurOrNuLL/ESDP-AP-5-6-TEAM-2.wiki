@@ -25,6 +25,7 @@
 * [Django][rules_for_django]
 * [Django REST framework][rules_for_drf]
 * [PostgreSQL][rules_for_postgresql]
+* [Dot Env][rules_for_dotenv]
 
 ### О нас
 * [О нас][aboutus]
@@ -51,6 +52,8 @@
 [rules_for_drf]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Django-REST-framework
 
 [rules_for_postgresql]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/PostgreSQL
+
+[rules_for_dotenv]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Dot-Env
 
 [price]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Price-List
 
