@@ -25,7 +25,7 @@
 * [Django][rules_for_django]
 * [Django REST framework][rules_for_drf]
 * [PostgreSQL][rules_for_postgresql]
-* [Dot Env][rules_for_dotenv]
+* [Dotenv][rules_for_dotenv]
 
 ### О нас
 * [О нас][aboutus]
