@@ -26,6 +26,7 @@
 * [PostgreSQL][rules_for_postgresql]
 * [Dotenv][rules_for_dotenv]
 * [Docker][rules_for_docker]
+* [Flake8][rules_for_flake8]
 
 ### О нас
 * [О нас][aboutus]
@@ -55,6 +56,8 @@
 [rules_for_dotenv]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Dot-Env
 
 [rules_for_docker]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Docker
+
+[rules_for_flake8]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Flake8
 
 [price]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Price-List
 
