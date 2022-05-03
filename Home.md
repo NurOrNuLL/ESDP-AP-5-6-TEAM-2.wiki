@@ -1,12 +1,12 @@
 # Добро пожаловать ESDP-AP-5-6-TEAM-2 wiki!
 
-### Тех задание и часть прайс листа
+## Техническое задание
 
 * [Техническое задание v1][techdocs]
 * [Техническое задание v2][ourtechdocs]
 * [Прайс лист][price]
 
-### Правила ведения git
+## Правила ведения git
 
 * [GitFlow][rules_for_our_gitflow]
 * [Правила для to-do][rules_for_todo]
@@ -14,11 +14,11 @@
 * [Правила для bug_fix][rules_for_bug_fix]
 * [Правила заполнения коммитов][rules_for_commit]
 
-### Наши отчеты
+## Наши отчеты
 
 * [Отчеты][reports]
 
-### Библиотека
+## Библиотека
 
 * [Django][rules_for_django]
 * [Django REST framework][rules_for_drf]
@@ -27,7 +27,7 @@
 * [Docker][rules_for_docker]
 * [Flake8][rules_for_flake8]
 
-### О нас
+## О нас
 * [О нас][aboutus]
 
 [aboutus]:https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9E-%D0%BD%D0%B0%D1%81
