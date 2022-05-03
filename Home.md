@@ -14,6 +14,7 @@
 * [Правила для enchancement][rules_for_enchancement]
 * [Правила для bug_fix][rules_for_bug_fix]
 * [Правила заполнения коммитов][rules_for_commit]
+* [Версионирование API][rules_for_api_version]
 
 ## Отчеты
 
@@ -67,3 +68,4 @@
 [functional]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/functional
 
 [usermanual]: https://github.com/myproject/wiki/User-manual
+[rules_for_api_version]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-API
