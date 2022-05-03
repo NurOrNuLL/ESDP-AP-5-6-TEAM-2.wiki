@@ -16,6 +16,7 @@
 * [Правила для **bug fix**][rules_for_bug_fix]
 * [Правила для **docs**][rules_for_docs]
 * [Правила заполнения коммитов][rules_for_commit]
+* [Версионирование API][rules_for_api_version]
 
 ### Отчеты
 
