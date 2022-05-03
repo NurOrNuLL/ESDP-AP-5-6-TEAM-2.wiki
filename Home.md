@@ -5,6 +5,7 @@
 * [Техническое задание v1][techdocs]
 * [Техническое задание v2][ourtechdocs]
 * [Прайс лист][price]
+* [Бизнес модели и функционал][functional]
 
 ## Правила
 
@@ -59,5 +60,7 @@
 [rules_for_flake8]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Flake8
 
 [price]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Price-List
+
+[functional]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/functional
 
 [usermanual]: https://github.com/myproject/wiki/User-manual
