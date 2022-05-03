@@ -6,7 +6,7 @@
 * [Техническое задание v2][ourtechdocs]
 * [Прайс лист][price]
 
-## Правила ведения git
+## Правила
 
 * [GitFlow][rules_for_our_gitflow]
 * [Правила для to-do][rules_for_todo]
