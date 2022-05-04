@@ -16,7 +16,7 @@
 * [Правила для **bug fix**][rules_for_bug_fix]
 * [Правила для **docs**][rules_for_docs]
 * [Правила заполнения коммитов][rules_for_commit]
-* [Версионирование API][rules_for_api_version]
+* [Правила версионирование API][rules_for_api_version]
 
 ### Отчеты
 
@@ -31,6 +31,7 @@
 * [Docker][rules_for_docker]
 * [Flake8][rules_for_flake8]
 * [Swagger][rules_for_swagger]
+* [Версионирование API][rules_for_api_version]
 
 ### О нас
 * [О нас][aboutus]
