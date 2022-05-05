@@ -1,4 +1,4 @@
-# **Django logging**
+# **Python logging**
 
 ## Общая информация
 
