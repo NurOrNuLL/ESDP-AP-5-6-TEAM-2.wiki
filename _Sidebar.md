@@ -32,6 +32,7 @@
 * [Flake8][rules_for_flake8]
 * [Swagger][rules_for_swagger]
 * [Версионирование API][rules_for_api_version]
+* [Логирование][rules_for_logging]
 
 ### О нас
 * [О нас][aboutus]
@@ -54,6 +55,7 @@
 [techdocs]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5
 [ourtechdocs]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9D%D0%B0%D1%88%D0%B5-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%B5%D1%85-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8
 
+
 [rules_for_django]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Django-framework
 
 [rules_for_drf]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Django-REST-framework
@@ -69,6 +71,8 @@
 [rules_for_swagger]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/Swagger
 
 [rules_for_api_version]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-API
+
+[rules_for_logging] https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%9B%D0%BE%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2-Django
 
 [price]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Price-List
 
