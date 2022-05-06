@@ -6,101 +6,62 @@ Swagger — это технология, которая позволяет до�
 
 ### Установка
 
-Для интеграции swagger, у вас должны быть установлены: **Python3, pip, virtualenv** и **drf-yasg** в виртуальное окружение. 
+Для начала установите drf-spectacular:
+```
+$ pip install drf-spectacular
+```
 
-Для начала перейдем в проектную папку.
-Далее в корне проекта создадим виртуальное окружение Python 3:
+Теперь нам необходимо изменить наш конфигурационный файл core/settings.py:
 ```
-$ virtualenv -p python3 venv
-```
-или:
-```
-$ python3 -m virtualenv -p python3 venv
-```
-Если ни одна из приведённых команд не работает, убедитесь, что у вас корректно установлена библиотека virtualenv.
+INSTALLED_APPS = [
+    ...
+    'drf_spectacular',
+]
 
-Далее активируем виртуальное окружение для установки пакетов внутри виртуального окружения:
+
+REST_FRAMEWORK = {
+    ...
+    'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
+}
+
+
+SPECTACULAR_SETTINGS = {
+    'TITLE': 'Ваш title, который будет виден на странице сваггера',
+    'DESCRIPTION': 'Ваше описание',
+    'VERSION': 'Ваша версия сайта',
+    'SERVE_INCLUDE_SCHEMA': False,
+}
 ```
-$ source venv/bin/activate
-```
-или:
-```
-$ . venv/bin/activate
-```
-Для установки зависимостей из файла:
-```
-(venv) ...$ pip install -r requirements.txt
-```
-Также drf-yasg можно установить самостоятельно:
-```
-$ pip install drf-yasg
-```
+
 Далее добавляем в файл core/urls.py:
 ```
-from drf_yasg.views import get_schema_view
-from drf_yasg import openapi
-
-schema_view = get_schema_view(
-    openapi.Info(
-        title="Snippets API",
-        default_version='v1',
-        description="Test description",
-        terms_of_service="https://www.google.com/policies/terms/",
-        contact=openapi.Contact(email="contact@snippets.local"),
-        license=openapi.License(name="BSD License"),
-    ),
-    patterns=[path('api/', include('ваш url файл из приложения api')), ],
-    public=True,
-    permission_classes=(permissions.AllowAny,),
-)
+...
+from drf_spectacular.views import SpectacularAPIView, SpectacularRedocView, SpectacularSwaggerView
 
 urlpatterns = [
-    path(
-        'swagger-ui/',
-        TemplateView.as_view(
-            template_name='swaggerui/swaggerui.html',
-            extra_context={'schema_url': 'openapi-schema'}
-        ),
-        name='swagger-ui'),
-    url(
-        r'^swagger(?P<format>\.json|\.yaml)$',
-        schema_view.without_ui(cache_timeout=0),
-        name='schema-json'),
-   ...
+    ...
+    path('api/schema/', SpectacularAPIView.as_view(), name='schema'),
+    path('api/schema/swagger-ui/', SpectacularSwaggerView.as_view(url_name='schema'), name='swagger-ui'),
+    path('api/schema/redoc/', SpectacularRedocView.as_view(url_name='schema'), name='redoc'),
+]
 ```
 
-Для TemplateView нам понадобится создать шаблон в /templates/swaggerui/swaggerui.html:
-```
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Swagger</title>
-    <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="//unpkg.com/swagger-ui-dist@3/swagger-ui.css" />
-  </head>
-  <body>
-    <div id="swagger-ui"></div>
-    <script src="//unpkg.com/swagger-ui-dist@3/swagger-ui-bundle.js"></script>
-    <script>
-    const ui = SwaggerUIBundle({
-        url: "{% url "schema-json" ".yaml" %}",
-        dom_id: '#swagger-ui',
-        presets: [
-          SwaggerUIBundle.presets.apis,
-          SwaggerUIBundle.SwaggerUIStandalonePreset
-        ],
-        layout: "BaseLayout",
-        requestInterceptor: (request) => {
-          request.headers['X-CSRFToken'] = "{{ csrf_token }}"
-          return request;
-        }
-      })
-    </script>
-  </body>
-</html>
-```
+Попробуйте открыть документацию своего api в браузере: http://localhost:8000/api/schema/swagger-ui/
 
-Попробуйте открыть документацию своего api в браузере: http://localhost:8000/swagger-ui/
+## Важно
+Если у вас view для api написаны через наследование от **APIView**, то необходимо переписать их на наследование от **GenericAPIView** или **ModelViewSet**. Иначе при загрузке, swagger-ui не будет видеть параметры для автогенерации json при отправке api для изменения БД
+Например:
+```
+from rest_framework.generics import GenericAPIView
+from rest_framework.viewsets import ModelViewSet
+from api.serializers import TestSerializer
 
-Более подробно с тестовым проектом https://habr.com/ru/company/otus/blog/583220/
+
+class TestAPIView(GenericAPIView):
+    serializer_class=TestSerializer
+    ...
+
+class TestViewSet(ModelViewSet):
+    serializer_class=TestSerializer
+    ...
+```
