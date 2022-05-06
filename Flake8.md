@@ -16,21 +16,3 @@ $ flake8 my_project
 myfile.py:1: 'sys' imported but unused
 myfile.py:4:1: E302 expected 2 blank lines, found 1
 ```
-### Интеграция с PyCharm
-Откройте настройки External Tools в File → Settings → Tools и нажмите на “+”, затем заполните поля по этому шаблону:
-
-![](https://habrastorage.org/r/w1560/files/850/84c/553/85084c5536204b83ac61ab31586ab128.png)
-
-После этого нажмите на Output Filters, а затем на “+”, чтобы добавить новое правило для вывода сообщений от флейка:
-
-![](https://habrastorage.org/r/w1560/files/8e1/31d/5b5/8e131d5b5b9c49759ef285cd8cdf5309.png)
-
-_Здесь мы говорим PyCharm, что хотим, чтобы в выводе строки с ошибками были кликабельными и открывали в редакторе файл и место с ошибкой_
-
-Все. Интеграция Flake8 с PyCharm закончена. Чтобы вызвать флейк и проверить свой код, кликаем правой кнопкой мыши на файл/директорию, которую мы хотим проверить, и в контекстном меню выбираем External Tools → Flake8.
-
-![](https://habrastorage.org/r/w1560/files/584/8f2/d78/5848f2d787ff46c19bdcff25f84cd581.png)
-
-В выводе PyCharm появится кликабельный список нарушений в выбранном файле/директории:
-
-![](https://habrastorage.org/r/w1560/files/539/150/d68/539150d68b744277b330b0b80abb6fb8.png)
