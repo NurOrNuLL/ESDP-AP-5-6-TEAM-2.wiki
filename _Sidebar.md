@@ -31,7 +31,6 @@
 * [Docker][rules_for_docker]
 * [Flake8][rules_for_flake8]
 * [Swagger][rules_for_swagger]
-* [Версионирование API][rules_for_api_version]
 * [Логирование][rules_for_logging]
 
 ### О нас
