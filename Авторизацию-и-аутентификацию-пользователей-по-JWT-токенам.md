@@ -13,7 +13,9 @@
 * **Декодировать код можно по ссылке** [ссылка](https://jwt.io/)
 
 ## Установка библиотеки и подключение к проекту
-* ```pip install djangorestframework-simplejwt```
+```
+pip install djangorestframework-simplejwt
+```
 * далее в проекте django в файле settings.py в 
 ```
 INSTALLED_APPS = [
@@ -73,7 +75,7 @@ SIMPLE_JWT = {
 ```
 
 
-* далее в urls.py 
+* далее в проекте django в файле urls.py 
 ```
 from rest_framework_simplejwt.views import (
     TokenObtainPairView,
