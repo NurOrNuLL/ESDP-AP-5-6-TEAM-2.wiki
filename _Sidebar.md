@@ -31,7 +31,7 @@
 * [Flake8][rules_for_flake8]
 * [Swagger][rules_for_swagger]
 * [Логирование][rules_for_logging]
-* [JWT Токен][rules_for_jwt_token]
+* [JWT Токены][rules_for_jwt_token]
 
 ### О нас
 * [О нас][aboutus]
