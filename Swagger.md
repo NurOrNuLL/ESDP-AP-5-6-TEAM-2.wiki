@@ -6,47 +6,58 @@ Swagger — это технология, которая позволяет до�
 
 ### Установка
 
-Для начала установите drf-spectacular:
+Для начала установите drf-yasg:
 ```
-$ pip install drf-spectacular
+$ pip install drf-yasg
 ```
 
 Теперь нам необходимо изменить наш конфигурационный файл core/settings.py:
 ```
 INSTALLED_APPS = [
     ...
-    'drf_spectacular',
+    'drf_yasg',
 ]
 
 
-REST_FRAMEWORK = {
-    ...
-    'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
-}
-
-
-SPECTACULAR_SETTINGS = {
-    'TITLE': 'Ваш title, который будет виден на странице сваггера',
-    'DESCRIPTION': 'Ваше описание',
-    'VERSION': 'Ваша версия сайта',
-    'SERVE_INCLUDE_SCHEMA': False,
+# Настройки для авторизации по токену
+SWAGGER_SETTINGS = {
+    'SECURITY_DEFINITIONS': {
+        'Token': {
+            'type': 'apiKey',
+            "name": "Authorization",
+            "in": "header"
+        }
+    }
 }
 ```
 
 Далее добавляем в файл core/urls.py:
 ```
 ...
-from drf_spectacular.views import SpectacularAPIView, SpectacularRedocView, SpectacularSwaggerView
+from rest_framework import permissions
+from drf_yasg.views import get_schema_view
+from drf_yasg import openapi
+
+
+schema_view = get_schema_view(
+   openapi.Info(
+      title="HeadHunter API",
+      default_version='v1',
+   ),
+   public=True,
+   permission_classes=[permissions.AllowAny],
+)
+
 
 urlpatterns = [
     ...
-    path('api/schema/', SpectacularAPIView.as_view(), name='schema'),
-    path('api/schema/swagger-ui/', SpectacularSwaggerView.as_view(url_name='schema'), name='swagger-ui'),
-    path('api/schema/redoc/', SpectacularRedocView.as_view(url_name='schema'), name='redoc'),
+    path('schema/', schema_view.without_ui(cache_timeout=0), name='schema-json'),
+    path('swagger-ui/', schema_view.with_ui('swagger', cache_timeout=0), name='schema-swagger-ui'),
+    path('redoc/', schema_view.with_ui('redoc', cache_timeout=0), name='schema-redoc'),
 ]
 ```
 
-Попробуйте открыть документацию своего api в браузере: http://localhost:8000/api/schema/swagger-ui/
+Попробуйте открыть документацию своего api в браузере: http://localhost:8000/swagger-ui/
 
 ### Авторизация на swagger-ui
 Чтобы авторизоваться по токену необходимо:
