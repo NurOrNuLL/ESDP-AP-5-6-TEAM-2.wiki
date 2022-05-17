@@ -32,7 +32,7 @@
 * [Swagger][rules_for_swagger]
 * [Логирование][rules_for_logging]
 * [JWT Токены][rules_for_jwt_token]
-* [Патерн репозиторий][pattern_repository]
+* [Паттерн репозиторий][pattern_repository]
 
 ### О нас
 * [О нас][aboutus]
