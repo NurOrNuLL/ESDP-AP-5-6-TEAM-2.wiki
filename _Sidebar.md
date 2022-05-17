@@ -32,6 +32,7 @@
 * [Swagger][rules_for_swagger]
 * [Логирование][rules_for_logging]
 * [JWT Токены][rules_for_jwt_token]
+* [Патерн репозиторий][pattern_repository]
 
 ### О нас
 * [О нас][aboutus]
@@ -81,4 +82,4 @@
 
 [usermanual]: https://github.com/myproject/wiki/User-manual
 
-[patern_repository]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%9F%D0%B0%D1%82%D1%82%D0%B5%D1%80%D0%BD-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9
+[pattern_repository]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%9F%D0%B0%D1%82%D1%82%D0%B5%D1%80%D0%BD-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9
