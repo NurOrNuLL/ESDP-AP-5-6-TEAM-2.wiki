@@ -30,6 +30,7 @@
 * [Swagger][rules_for_swagger]
 * [Логирование][rules_for_logging]
 * [Авторизация и аутентификация пользователей по JWT токенам][jwt]
+* [Паттерн репозиторий][pattern_repository]
 
 ## О нас
 * [О нас][aboutus]
