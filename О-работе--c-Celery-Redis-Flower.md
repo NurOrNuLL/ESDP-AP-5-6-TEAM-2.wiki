@@ -15,10 +15,13 @@ Redis рекомендуется как брокер для celery.
 
 1. Celery
 ``` pip install celery```
+[ссылка на документацию](https://docs.celeryq.dev/en/stable/)
 2. Redis
 ```pip install redis```
+[ссылка на документацию](https://redis.io/docs/getting-started/)
 3. Flower
 ```pip install flower```
+[ссылка на документацию](https://flower.readthedocs.io/en/latest/install.html)
 * В корневой папке настроек Django (например: она называется **core**) в вашем проекте создаете файл **celery.py** и туда записываете настройки описанные ниже
 ```
 import os
