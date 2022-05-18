@@ -98,6 +98,19 @@ def download_a_cat():
     return True
 ```
 
+Далее в приложении в views.py импортирему задачи и закрепляем к view функцию задачи по методу delay()
+```
+from django.http import HttpResponse
+
+# Create your views here.
+from . import tasks
+
+
+def home(request):
+    tasks.download_a_cat.delay()
+    return HttpResponse('<h1>I loading cats</h1>')
+```
+
 ### Запуск приложения с celery redis flower
 * запуск можно произвести в нескольких терминалах
 
