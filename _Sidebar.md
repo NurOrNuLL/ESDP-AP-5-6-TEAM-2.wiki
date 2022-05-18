@@ -33,7 +33,7 @@
 * [Логирование][rules_for_logging]
 * [JWT Токены][rules_for_jwt_token]
 * [Паттерн репозиторий][pattern_repository]
-* [Celery-redis-worker-flower][celery_redis_flower]
+* [О работе с Celery Redis Flower][celery_redis_flower]
 
 ### О нас
 * [О нас][aboutus]
