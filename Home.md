@@ -31,6 +31,7 @@
 * [Логирование][rules_for_logging]
 * [Авторизация и аутентификация пользователей по JWT токенам][jwt]
 * [Паттерн репозиторий][pattern_repository]
+* [О работе с Celery Redis Flower][celery_redis_flower]
 
 ## О нас
 * [О нас][aboutus]
