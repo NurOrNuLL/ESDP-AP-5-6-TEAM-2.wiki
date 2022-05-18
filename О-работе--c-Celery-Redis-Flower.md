@@ -1,7 +1,7 @@
 # Django и Celery. Установка
 
 * **Celery**
->Это распределенная асинхронная очередь заданий, которая обладает широким функционалом. В нашем [конструкторе сайтов](http://cms.biggo.ru/) нам часто приходиться запускать асинхронные с точки зрения ответа пользователю задачи.
+>Это распределенная асинхронная очередь заданий, которая обладает широким функционалом. В web приложениях нам часто приходиться запускать асинхронные с точки зрения ответа пользователю задачи.
 
 * **Redis**
 >Брокер сообщений - это хранилище, которое взаимодействует как транспорт между производителем и потребителем.
@@ -65,6 +65,35 @@ CELERY_ACCEPT_CONTENT = ['application/json']
 CELERY_TASK_SERIALIZER = 'json'
 CELERY_RESULT_SERIALIZER = 'json'
 ```
+
+### Как навестить задачи для celery
+
+* Например есть приложение в котором при обновлении страницы в папку cats загружаются фотографии котиков. В данном приложении создаем файл **tasks.py** и с celery импортирем task или через декоратор @app.task() закрепляем к выполняемой функции загрузки задачу 
+
+```
+# Create your tasks here
+import requests as r
+import uuid
+
+from celery import shared_task
+from django.conf import settings
+
+CAT_URL = 'https://thecatapi.com/api/images/get?format=src&type=gif'
+from core.celery import app
+
+
+@app.task()
+def download_a_cat():
+    resp = r.get(CAT_URL)
+    file_ext = resp.headers.get('Content-Type').split('/')[1]
+    path = settings.BASE_DIR / 'cats' / (str(uuid.uuid4()) + "." + file_ext)
+    with open(path, 'wb') as f:
+        for chunk in resp.iter_content(chunk_size=128):
+            f.write(chunk)
+    return True
+```
+
+
 
 
 
