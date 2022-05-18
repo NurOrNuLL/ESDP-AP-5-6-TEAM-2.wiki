@@ -17,6 +17,8 @@ Redis рекомендуется как брокер для celery.
 ``` pip install celery```
 2. Redis
 ```pip install redis```
+3. Flower
+```pip install flower```
 * В корневой папке настроек Django (например: она называется **core**) в вашем проекте создаете файл **celery.py** и туда записываете настройки описанные ниже
 ```
 import os
@@ -93,6 +95,20 @@ def download_a_cat():
     return True
 ```
 
+### Запуск приложения с celery redis flower
+* запуск можно произвести в нескольких терминалах
+
+Терминал 1
+Запускаем проект как обычно ```python manage.py runserver```
+
+Терминал 2
+Запускаем celery worker ```celery -A core worker -l info```
+
+Терминал 3
+Запускаем celery flower ``` celery -A core flower --adsress=127.0.0.6 --port=5556```
+
+Пример работы Celery Flower
+![](https://i.imgur.com/tX69gkY.png)
 
 
 
