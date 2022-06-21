@@ -40,13 +40,13 @@ b.save()
 Вы получите **RecordModifiedError** на этапе **b.save()**
 
 
-Каждое обновление преобразуется в следующий SQL, например:
+Каждое обновление преобразуется в следующий SQL запрос, например:
 ```
 UPDATE mymodel SET version=NEW_VERSION, ... WHERE id = PK AND version = VERSION_NUMBER
 ```
 
 ### Установка
-Установите с помощью pip, включая любые дополнительные пакеты, которые вы хотите...
+Установите с помощью [pip](https://pypi.org/project/django-concurrency/):
 
 ```
 pip install django-concurrency
