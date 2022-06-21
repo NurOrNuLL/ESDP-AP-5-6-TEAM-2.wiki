@@ -26,7 +26,7 @@ class ConcurrentModel( models.Model ):
     name = models.CharField(max_length=100)
 ```
 
-Тепер если попытаетесь сделать следующее:
+Теперь если Вы попытаетесь сделать следующее:
 ```
 a = ConcurrentModel.objects.get(pk=1)
 a.name = '1'
@@ -51,61 +51,6 @@ UPDATE mymodel SET version=NEW_VERSION, ... WHERE id = PK AND version = VERSION_
 ```
 pip install django-concurrency
 ```
+Перейдите на (https://github.com/saxix/django-concurrency), если вам нужно загрузить пакет или клонировать репозиторий.
 
-
-
-Если вы собираетесь использовать доступный для просмотра API, вы, вероятно, также захотите добавить представления входа в систему и выхода из системы REST. Добавьте следующее в корневой urls.pyфайл.
-```
-urlpatterns = [
-    ...
-    path('api-auth/', include('rest_framework.urls'))
-]
-```
-Обратите внимание, что URL-адрес может быть любым.
-### Пример
-Давайте рассмотрим краткий пример использования среды REST для создания простого API на основе модели.
-
-Мы создадим API для чтения и записи для доступа к информации о пользователях нашего проекта.
-
-Любые глобальные настройки API-интерфейса REST framework хранятся в одном словаре конфигурации с именем REST_FRAMEWORK. Начните с добавления следующего в ваш settings.pyмодуль:
-```
-REST_FRAMEWORK = {
-    # Use Django's standard `django.contrib.auth` permissions,
-    # or allow read-only access for unauthenticated users.
-    'DEFAULT_PERMISSION_CLASSES': [
-        'rest_framework.permissions.DjangoModelPermissionsOrAnonReadOnly'
-    ]
-}
-```
-Не забудьте убедиться, что вы также добавили rest_frameworkв свой файл INSTALLED_APPS.
-
-Теперь мы готовы создать наш API. Вот корневой urls.pyмодуль нашего проекта:
-```
-from django.urls import path, include
-from django.contrib.auth.models import User
-from rest_framework import routers, serializers, viewsets
-
-# Serializers define the API representation.
-class UserSerializer(serializers.HyperlinkedModelSerializer):
-    class Meta:
-        model = User
-        fields = ['url', 'username', 'email', 'is_staff']
-
-# ViewSets define the view behavior.
-class UserViewSet(viewsets.ModelViewSet):
-    queryset = User.objects.all()
-    serializer_class = UserSerializer
-
-# Routers provide an easy way of automatically determining the URL conf.
-router = routers.DefaultRouter()
-router.register(r'users', UserViewSet)
-
-# Wire up our API using automatic URL routing.
-# Additionally, we include login URLs for the browsable API.
-urlpatterns = [
-    path('', include(router.urls)),
-    path('api-auth/', include('rest_framework.urls', namespace='rest_framework'))
-]
-```
-Теперь вы можете открыть API в своем браузере по адресу http://127.0.0.1:8000/ и просмотреть новый «пользовательский» API. Если вы используете элемент управления входом в систему в правом верхнем углу, вы также сможете добавлять, создавать и удалять пользователей из системы.
-
+django-concurrency не нужно добавлять в INSTALLED_APPS, если только вы не хотите запускать тесты или использовать теги шаблонов и/или интеграцию администратора.
