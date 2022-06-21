@@ -15,13 +15,13 @@ Django Concurrency — это библиотека для оптимистичн
 Может обрабатывать внешние обновления.
 
 ### Как это работает
-django-concurrency работает путём добавления concurrency.fields.VersionField к каждой модели. Каждый раз при сохранении записи, номер версии изменяется (используемый алгоритм зависит от реализации используемого concurrency.fields (см. [Поля](https://django-concurrency.readthedocs.io/en/latest/fields.html#fields)).
+django-concurrency работает путём добавления concurrency.fields.VersionField к каждой модели. Каждый раз при сохранении записи, номер версии изменяется (используемый алгоритм зависит от реализации используемого concurrency.fields (см. [Fields](https://django-concurrency.readthedocs.io/en/latest/fields.html#fields)).
 
 ### Установка
 Установите с помощью pip, включая любые дополнительные пакеты, которые вы хотите...
 
 ```
-pip install djangorestframework
+pip install django-concurrency
 pip install markdown       # Markdown support for the browsable API.
 pip install django-filter  # Filtering support
 ```
