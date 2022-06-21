@@ -33,6 +33,7 @@
 * [Паттерн репозиторий][pattern_repository]
 * [О работе с Celery Redis Flower][celery_redis_flower]
 * [AWS s3]
+* [Django concurrency][rules_for_django_concurrency]
 
 ## О нас
 * [О нас][aboutus]
@@ -82,3 +83,5 @@
 
 [celery_redis_flower]:https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%9E-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5--c-Celery-Redis-Flower
 [AWS s3]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/AWS-s3(Simple-Storage-Service)
+
+[rules_for_django_concurrency]:https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/Django-Concurrency
