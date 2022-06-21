@@ -35,6 +35,8 @@
 * [Паттерн репозиторий][pattern_repository]
 * [О работе с Celery Redis Flower][celery_redis_flower]
 * [AWS s3]
+* [Django concurrency][rules_for_django_concurrency]
+
 
 ### О нас
 * [О нас][aboutus]
