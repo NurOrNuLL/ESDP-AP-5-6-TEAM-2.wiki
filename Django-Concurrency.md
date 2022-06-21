@@ -26,31 +26,34 @@ class ConcurrentModel( models.Model ):
     name = models.CharField(max_length=100)
 ```
 
+Тепер если попытаетесь сделать следующее:
+```
+a = ConcurrentModel.objects.get(pk=1)
+a.name = '1'
+
+b = ConcurrentModel.objects.get(pk=1)
+b.name = '2'
+
+a.save()
+b.save()
+```
+Вы получите **RecordModifiedError** на этапе **b.save()**
+
+
 Каждое обновление преобразуется в следующий SQL, например:
 ```
 UPDATE mymodel SET version=NEW_VERSION, ... WHERE id = PK AND version = VERSION_NUMBER
 ```
-
 
 ### Установка
 Установите с помощью pip, включая любые дополнительные пакеты, которые вы хотите...
 
 ```
 pip install django-concurrency
-pip install markdown       # Markdown support for the browsable API.
-pip install django-filter  # Filtering support
 ```
-...или клонируйте проект с github.
-```
-git clone https://github.com/encode/django-rest-framework
-```
-Добавьте 'rest_framework' в свою INSTALLED_APPS настройку.
-```
-INSTALLED_APPS = [
-    ...
-    'rest_framework',
-]
-```
+
+
+
 Если вы собираетесь использовать доступный для просмотра API, вы, вероятно, также захотите добавить представления входа в систему и выхода из системы REST. Добавьте следующее в корневой urls.pyфайл.
 ```
 urlpatterns = [
