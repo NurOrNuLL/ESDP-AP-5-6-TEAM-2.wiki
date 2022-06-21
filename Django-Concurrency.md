@@ -1,4 +1,3 @@
-https://github.com/saxix/django-concurrency
 # Django Concurrency
 
 ### Описание
