@@ -80,4 +80,4 @@
 [AWS s3]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/AWS-s3(Simple-Storage-Service)
 
 [rules_for_django_concurrency]:https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/Django-Concurrency
-[websockets][https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/WebSockets]
+[websockets]:[https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/WebSockets]
