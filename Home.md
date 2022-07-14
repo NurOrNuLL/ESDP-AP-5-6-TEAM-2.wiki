@@ -1,83 +1,76 @@
 # Добро пожаловать!
 
-## Техническое задание
 
-* [Техническое задание][techdocs]
-* [Основной функционал][ourtechdocs]
-* [Прайс лист][price]
 
-## Правила
+## Как запустить наш проект?
+### Установка зависимостей
 
-* [GitFlow][rules_for_our_gitflow]
-* [Правила для to-do][rules_for_todo]
-* [Правила для enchancement][rules_for_enchancement]
-* [Правила для bug_fix][rules_for_bug_fix]
-* [Правила заполнения коммитов][rules_for_commit]
-* [Версионирование API][rules_for_api_version]
+Установите python 3.8.10 с [офф. сайта](https://www.python.org/)
 
-## Отчеты
+Создаем окружение и устанавливаем зависимости
+```
+python3.8 -m venv env
 
-* [Отчеты][reports]
+source env/bin/activate # Для Linux
+source env/Scripts/activate # Для Windows
 
-## Библиотека
+pip install -r requirements.txt
+```
 
-* [Django][rules_for_django]
-* [Django REST framework][rules_for_drf]
-* [PostgreSQL][rules_for_postgresql]
-* [Dotenv][rules_for_dotenv]
-* [Docker][rules_for_docker]
-* [Flake8][rules_for_flake8]
-* [Swagger][rules_for_swagger]
-* [Логирование][rules_for_logging]
-* [О работе с Celery Redis Flower][celery_redis_flower]
-* [AWS s3]
-* [Django concurrency][rules_for_django_concurrency]
-* [WebSockets][websockets]
+Установите redis с [офф. сайта](https://redis.io/)
 
-## О нас
-* [О нас][aboutus]
+Запускаем редис
+```
+sudo service redis-server start
+```
 
-[aboutus]:https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9E-%D0%BD%D0%B0%D1%81
-[reports]:https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9E%D1%82%D1%87%D0%B5%D1%82%D1%8B
+В корне создаем файл: .env
+```
+touch .env
+```
 
-[rules_for_todo]:https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%B7%D0%B0%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BB%D0%B5%D0%B9%D0%B1%D0%BB%D0%B0-to-do
+Создайте aws s3 bucket и получите ACCESS_KEY и SECRET_ACCESS_KEY на [офф. сайте](https://aws.amazon.com/)
 
-[rules_for_enchancement]:https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%B7%D0%B0%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BB%D0%B5%D0%B9%D0%B1%D0%BB%D0%B0-enchancement
+Запустите эту команду для генерации SECRET_KEY
+```
+python -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'
+```
 
-[rules_for_bug_fix]:https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%B7%D0%B0%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BB%D0%B5%D0%B9%D0%B1%D0%BB%D0%B0-bug_fix
+Добавте в .env такие данные:
+```
+SECRET_KEY='...' # Вместо ... сгенерированный ранее SECRET_KEY
+DEBUG=True
+ALLOWED_HOST='127.0.0.1'
+SQL_DATABASE='postgress'
+SQL_USER='postgress'
+SQL_PASSWORD='postgress'
+SQL_PORT=5432
+SQL_HOST='127.0.0.1'
+AWS_ACCESS_KEY_ID='...' # Вместо ... ваш ACCESS_KEY
+AWS_SECRET_ACCESS_KEY='...' # Вместо ... ваш SECRET_ACCESS_KEY
+AWS_BUCKET_NAME='...' # Вместо ... ваше название aws s3 bucket
+REDIS_HOST='0.0.0.0'
+REDIS_PORT='6379'
+CACHE_HOST='127.0.0.1'
+```
 
-[rules_for_our_gitflow]:https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%88%D0%B5%D0%B3%D0%BE-GitFlow
+Установите PostgreSQL с [офф. сайта](https://www.postgresql.org/download/)
 
-[rules_for_commit]:https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%B7%D0%B0%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B8%D1%82%D0%BE%D0%B2
+Создайте базу данных и роль в postgres:
+```
+create database postgress;
+create user postgress with password 'postgress';
+grant all privileges on database postgress to postgress;
+```
 
-[techdocs]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5
-[ourtechdocs]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB
+Запускаем проект:
+```
+python manage.py migrate
+python createsuperuser # Создаем супер пользователя для входа в админ панель
+python manage.py runserver # В первом терминале
+celery -A core worker  --loglevel=info # Во втором терминале
+```
 
-[rules_for_django]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Django-framework
-
-[rules_for_drf]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Django-REST-framework
-
-[rules_for_postgresql]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/PostgreSQL
-
-[rules_for_dotenv]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Dot-Env
-
-[rules_for_docker]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Docker
-
-[rules_for_flake8]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Flake8
-
-[rules_for_swagger]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/Swagger
-
-[price]: https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/Price-List
-
-[functional]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D0%B8-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB
-
-[usermanual]: https://github.com/myproject/wiki/User-manual
-[rules_for_api_version]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-API
-
-[rules_for_logging]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%9B%D0%BE%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2-Django
-
-[celery_redis_flower]:https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%9E-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5--c-Celery-Redis-Flower
-[AWS s3]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/AWS-s3(Simple-Storage-Service)
-
-[rules_for_django_concurrency]:https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/Django-Concurrency
-[websockets]:https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/WebSockets
+- Чтобы приложение заработало необходимо создать в админ панели организацию и филиал.
+- Открыть админ панель можно по url [127.0.0.1:8000/admin](http://127.0.0.1:8000/admin/)
+- Залогиньтесь ранее созданным супер пользователем
