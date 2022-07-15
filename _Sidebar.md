@@ -1,5 +1,8 @@
 # Навигация
 
+### О нас
+* [О нас][aboutus]
+
 ### Проектная документация
 
 * [Техническое задание][techdocs]
@@ -36,9 +39,6 @@
 * [Django concurrency][rules_for_django_concurrency]
 * [WebSockets][websockets]
 
-
-### О нас
-* [О нас][aboutus]
 
 [aboutus]:https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9E-%D0%BD%D0%B0%D1%81
 [reports]:https://github.com/AttractorSchool/ESDP-AP-5-6-TEAM-2/wiki/%D0%9E%D1%82%D1%87%D0%B5%D1%82%D1%8B
