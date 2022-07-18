@@ -19,6 +19,8 @@
 * [Правила для **docs**][rules_for_docs]
 * [Правила заполнения коммитов][rules_for_commit]
 * [Правила версионирование API][rules_for_api_version]
+* [Правила регистрации встреч с заказчиком и с ментором][rules_for_meetings]
+
 
 ### Отчеты
 
@@ -89,3 +91,5 @@
 [rules_for_django_concurrency]:https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/Django-Concurrency
 
 [websockets]:https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/WebSockets
+
+[rules_for_meetings]: https://github.com/NurOrNuLL/ESDP-AP-5-6-TEAM-2/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87-%D1%81-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%BC-%D0%B8-%D1%81-%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D1%80%D0%BE%D0%BC
