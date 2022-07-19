@@ -113,7 +113,7 @@
 | 1658132872 | 18.07.2022 14:29 | esdp2/celery |
 | 1658134737 | 18.07.2022 15:00 | esdp2/gservicegroup |
 | 1658134736 | 18.07.2022 15:00 | esdp2/celery |
-| <span style="color:blue">latest</span> | 18.07.2022 15:00 | esdp2/celery |
+| latest| 18.07.2022 15:00 | esdp2/celery |
 | 1658174855 | 19.07.2022 02:09 | esdp2/gservicegroup |
 | 1658175826 | 19.07.2022 02:25 | esdp2/gservicegroup |
 | 1658218575 | 19.07.2022 14:17 | esdp2/gservicegroup |
